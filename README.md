@@ -1,7 +1,19 @@
-# random-scripts
+# Random Scripts
 
-Collection of scripts for various things,
+Collection of scripts for various things.
 
-"fzfSearch" searches trough them and runs the selected script.
+`fzfSearch` searches through them and runs the selected script.
 
 ![screenshot](screenshot.png)
+
+## Usage
+
+```sh
+./fzfSearch
+```
+
+The script resolves its own location, so a symlink on `PATH` works as well.
+
+## License
+
+[MIT](LICENSE)
