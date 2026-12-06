@@ -1,8 +1,6 @@
 # Random Scripts
 
-Collection of scripts for various things.
-
-`fzfSearch` searches through them and runs the selected script.
+Shell scripts for Git, Docker, networking, and file tasks. Use `fzfSearch` to find and run a script.
 
 ![screenshot](screenshot.png)
 
@@ -16,4 +14,4 @@ The script resolves its own location, so a symlink on `PATH` works as well.
 
 ## License
 
-[MIT](LICENSE)
+[The Unlicense](LICENSE)
