@@ -6,6 +6,8 @@ Shell scripts for Git, Docker, networking, and file tasks. Use `fzfSearch` to fi
 
 ## Usage
 
+Requires `fzf` on `PATH`.
+
 ```sh
 ./fzfSearch
 ```
